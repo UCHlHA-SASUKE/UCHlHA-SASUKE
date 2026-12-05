@@ -7,7 +7,7 @@
 
   　　  　　  　　  　　  　　  　　  　　  　　  　　
 
-   　　　[straw](https://cursemark.straw.page/)　 [rntry](https://rentry.co/bodyflicker)　 [ata](https://uchiha.atabook.org/) 
+   　　　[straw](https://cursemark.straw.page/)　 [rntry](https://rentry.co/bodyflicker)　 [atabook](https://uchiha.atabook.org/) 
      
   　　　　　![](https://komarev.com/ghpvc/?username=UCHlHA-SASUKE&color=84836d&style=plastic&label=(｀ﾛ´)&abbreviated=true) <img width="15" src="https://github.com/user-attachments/assets/584854ec-9501-40b7-867c-56cd04a3958c" />
        
